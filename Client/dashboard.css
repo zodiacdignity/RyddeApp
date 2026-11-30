@@ -1,0 +1,384 @@
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #e9e9e9;
+    --white: #ffffff;
+    --text: #171717;
+    --muted: #666666;
+    --blue: #83d9fa;
+    --green: #74f8ae;
+    --coral: #ff7d80;
+    --pink: #e82f9b;
+    --radius: 18px;
+}
+
+body.app-page {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    display: block;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #1261ed;
+    outline-offset: 3px;
+}
+
+.app-shell {
+    width: 100%;
+    max-width: 1100px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 24px 20px 100px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 54px;
+}
+
+.topbar h1 {
+    font-size: 23px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.top-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.icon-button {
+    border: 0;
+    background: transparent;
+    color: #444;
+    min-width: 42px;
+    min-height: 42px;
+    font-size: 26px;
+}
+
+.logout-button {
+    border: 1px solid #bbb;
+    border-radius: 20px;
+    padding: 10px 15px;
+    background: white;
+}
+
+.welcome h2 {
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 65px;
+}
+
+.progress-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.progress-card {
+    min-height: 100px;
+    padding: 15px 8px;
+    border-radius: 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+}
+
+.progress-card strong {
+    font-size: 23px;
+}
+
+.progress-card.blue {
+    background: var(--blue);
+}
+
+.progress-card.green {
+    background: var(--green);
+}
+
+.progress-card.coral {
+    background: var(--coral);
+}
+
+.weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+    margin: 20px 0 35px;
+}
+
+.weekdays span {
+    background: #a5dcfa;
+    border-radius: 13px;
+    text-align: center;
+    padding: 12px 0;
+}
+
+.section-title {
+    color: #0043db;
+    font-size: 23px;
+    font-weight: 400;
+    margin: 0 0 12px;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.task-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    border-radius: 18px;
+    padding: 17px 18px;
+    min-height: 65px;
+}
+
+.task-name {
+    flex: 1;
+    font-size: 18px;
+}
+
+.task-check {
+    width: 33px;
+    height: 33px;
+    border: 2px solid #164aff;
+    border-radius: 10px;
+    background: white;
+    flex-shrink: 0;
+}
+
+.task-check:hover {
+    background: #e7edff;
+}
+
+.task-check:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.task-meta {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.page-title {
+    font-size: 30px;
+    font-weight: 400;
+    margin: 0 0 25px;
+}
+
+.pink-title {
+    color: var(--pink);
+}
+
+.page-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.page-toolbar h1 {
+    color: var(--pink);
+    font-size: 25px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.pink-icon {
+    color: var(--pink);
+    font-size: 28px;
+}
+
+.completed-panel {
+    background: white;
+    border-radius: 20px;
+    min-height: 220px;
+    padding: 22px;
+    margin-top: 45px;
+}
+
+.completed-panel h2 {
+    font-size: 21px;
+    color: var(--pink);
+    font-weight: 400;
+    margin: 0 0 20px;
+}
+
+.completed-item {
+    color: #888;
+    text-decoration: line-through;
+    margin: 15px 0;
+}
+
+.history-card {
+    background: white;
+    padding: 18px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+
+.history-card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.history-card p {
+    margin: 0;
+    color: #666;
+}
+
+.stat-row {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.stat-row-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.stat-bar {
+    background: #eee;
+    border-radius: 20px;
+    height: 15px;
+    overflow: hidden;
+}
+
+.stat-bar-fill {
+    background: var(--green);
+    height: 100%;
+    border-radius: 20px;
+}
+
+.empty-message {
+    color: var(--muted);
+    padding: 20px 0;
+}
+
+.feedback {
+    margin: 15px 0;
+    min-height: 20px;
+}
+
+.feedback.error {
+    color: #ad2525;
+}
+
+.feedback.success {
+    color: #15783a;
+}
+
+/* Navigation */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 8px max(10px, env(safe-area-inset-bottom));
+    z-index: 10;
+}
+
+.bottom-nav a {
+    color: #555;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    min-width: 55px;
+    font-size: 12px;
+}
+
+.bottom-nav a span {
+    font-size: 25px;
+}
+
+.bottom-nav a.active {
+    color: var(--pink);
+}
+
+/* Desktop */
+
+@media (min-width: 800px) {
+    .app-shell {
+        padding: 35px 45px 110px;
+    }
+
+    .progress-grid {
+        gap: 30px;
+    }
+
+    .progress-card {
+        min-height: 140px;
+    }
+
+    .task-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bottom-nav {
+        left: 50%;
+        transform: translateX(-50%);
+        max-width: 1100px;
+        border-radius: 18px 18px 0 0;
+    }
+}
+
+@media (max-width: 390px) {
+    .app-shell {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .progress-grid {
+        gap: 10px;
+    }
+
+    .progress-card {
+        font-size: 13px;
+    }
+
+    .weekdays {
+        gap: 7px;
+    }
+}

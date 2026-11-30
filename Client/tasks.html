@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryddeapp - Tasks</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="app-page" data-page="tasks">
+
+    <main class="app-shell">
+        <header class="page-toolbar">
+            <h1>Today⌄</h1>
+            <span class="pink-icon" aria-hidden="true">⚙</span>
+        </header>
+
+        <section>
+            <h2 class="page-title">Available chores</h2>
+
+            <div class="task-list" id="tasks-list"></div>
+            <p id="feedback" class="feedback" role="status"></p>
+        </section>
+
+        <section class="completed-panel">
+            <h2>
+                Completed Tasks
+                <span id="completed-count">0</span>
+            </h2>
+
+            <div id="completed-list"></div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+        <a href="dashboard.html"><span>⌂</span>Home</a>
+        <a class="active" href="tasks.html" aria-current="page">
+            <span>⌕</span>Tasks
+        </a>
+        <a href="tasks.html"><span>⊕</span>Add chore</a>
+        <a href="history.html"><span>▦</span>History</a>
+        <a href="statistics.html"><span>♜</span>Progress</a>
+    </nav>
+
+    <script src="app.js"></script>
+</body>
+</html>

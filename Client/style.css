@@ -1,0 +1,247 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.login-panel {
+    width: 100%;
+    max-width: 405px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-hello {
+    font-size: 60px;
+    font-weight: normal;
+    text-align: center;
+    margin: 0 0 80px;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 292px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.input-box {
+    width: 100%;
+    height: 70px;
+    padding: 0 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    border: 1px solid #bdbdbd;
+    border-radius: 64px;
+}
+
+.input-box svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    color: #808080;
+}
+
+.input-box input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 18px;
+}
+
+.input-box input::placeholder {
+    color: #808080;
+}
+
+.input-box:focus-within {
+    border-color: #00c928;
+}
+
+.eye-button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-button {
+    width: 100%;
+    height: 70px;
+    border: none;
+    border-radius: 64px;
+    background-color: #00c928;
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.login-button:hover {
+    background-color: #00b525;
+}
+
+.settings-button {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+}
+
+.settings-button svg {
+    width: 30px;
+    height: 30px;
+    color: #555;
+}
+
+@media (min-width: 600px) {
+    .settings-button {
+        right: 30px;
+    }
+}
+
+
+
+/* Dashboard */
+
+.dashboard-page {
+    display: block;
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 40px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.dashboard-header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.dashboard-header nav {
+    display: flex;
+    gap: 24px;
+}
+
+.dashboard-header a {
+    color: #333;
+    text-decoration: none;
+}
+
+.dashboard-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.welcome-section {
+    margin-bottom: 30px;
+}
+
+.welcome-section h2 {
+    font-size: 32px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    font-weight: normal;
+    color: #555;
+}
+
+.stat-card p {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.dashboard-tasks {
+    margin-top: 35px;
+}
+
+.task-card {
+    padding: 20px;
+    margin-bottom: 12px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .dashboard-header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-section h2 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryddeapp - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="app-page" data-page="dashboard">
+
+    <main class="app-shell">
+        <header class="topbar">
+            <h1><span data-username>Account</span>'s account</h1>
+
+            <div class="top-actions">
+                <button class="logout-button" data-logout>
+                    Logout
+                </button>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <h2>Good Morning, <span data-username></span>!</h2>
+        </section>
+
+        <section class="progress-grid">
+            <div class="progress-card blue">
+                <span>Daily<br>Progress</span>
+                <strong id="today-count">0</strong>
+            </div>
+
+            <div class="progress-card green">
+                <span>My<br>Progress</span>
+                <strong id="my-count">0</strong>
+            </div>
+
+            <div class="progress-card coral">
+                <span>Family<br>Progress</span>
+                <strong id="family-count">0</strong>
+            </div>
+        </section>
+
+        <div class="weekdays" aria-label="Days of the week">
+            <span>M</span>
+            <span>T</span>
+            <span>W</span>
+            <span>T</span>
+            <span>F</span>
+            <span>S</span>
+            <span>S</span>
+        </div>
+
+        <section>
+            <h2 class="section-title" id="today-heading">
+                Today
+            </h2>
+
+            <div class="task-list" id="dashboard-task-list"></div>
+            <p id="feedback" class="feedback" role="status"></p>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+        <a class="active" href="dashboard.html" aria-current="page">
+            <span>⌂</span>Home
+        </a>
+        <a href="tasks.html">
+            <span>⌕</span>Tasks
+        </a>
+        <a href="tasks.html">
+            <span>⊕</span>Add chore
+        </a>
+        <a href="history.html">
+            <span>▦</span>History
+        </a>
+        <a href="statistics.html">
+            <span>♜</span>Progress
+        </a>
+    </nav>
+
+    <script src="app.js"></script>
+</body>
+</html>
